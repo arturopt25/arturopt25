@@ -2,56 +2,56 @@
 
 ## Fullstack Engineer
 
-Soy Ingeniero en Computación con más de 8 años de experiencia construyendo productos web, plataformas SaaS e interfaces orientadas a negocio. Trabajo como desarrollador fullstack con una fuerte sensibilidad frontend: me gusta convertir ideas complejas en experiencias claras, responsivas y bien ejecutadas.
+I am a Computer Engineer with 8+ years of experience building web products, SaaS platforms, and business-oriented user interfaces. I work as a fullstack developer with a strong frontend focus: I enjoy turning complex ideas into clear, responsive, and well-crafted digital experiences.
 
-Mi enfoque combina criterio de producto, arquitectura pragmática y entrega constante. He trabajado con equipos remotos, clientes internacionales y proyectos full-cycle, participando desde el diseño técnico y la implementación hasta despliegues, coordinación de equipos y mejora continua.
+My approach combines product thinking, pragmatic architecture, and consistent delivery. I have worked with remote teams, international clients, and full-cycle projects, contributing from technical design and implementation to deployments, team coordination, and continuous improvement.
 
-También integro IA en mi flujo diario de ingeniería para acelerar desarrollo, debugging, documentación y toma de decisiones técnicas, manteniendo siempre revisión humana, calidad de código y control arquitectónico.
+I also integrate AI into my daily engineering workflow to accelerate development, debugging, documentation, and technical decision-making while keeping human review, code quality, and architectural control at the center.
 
-## Soft Skills y Lo Que Aporto
+## Soft Skills & What I Bring
 
-- **Criterio de producto:** traduzco necesidades de negocio en soluciones técnicas simples, escalables y mantenibles.
-- **Comunicación clara:** puedo trabajar con stakeholders, diseño, producto y equipos técnicos sin perder contexto ni foco.
-- **Liderazgo remoto:** tengo experiencia coordinando desarrolladores en distintos países, definiendo hitos, KPIs y prioridades.
-- **Ejecución consistente:** me enfoco en entregar valor real, reducir fricción y cuidar la calidad del resultado final.
-- **Mentalidad pragmática:** busco soluciones bien pensadas, evitando complejidad innecesaria y priorizando impacto.
-- **Aprendizaje continuo:** adopto nuevas herramientas, especialmente de IA, cuando ayudan a construir mejor y más rápido.
+- **Product-minded engineering:** I translate business needs into simple, scalable, and maintainable technical solutions.
+- **Clear communication:** I can work closely with stakeholders, designers, product teams, and engineers without losing context or focus.
+- **Remote leadership:** I have experience coordinating developers across different countries, defining milestones, KPIs, and priorities.
+- **Reliable execution:** I focus on delivering real value, reducing friction, and taking care of the final user experience.
+- **Pragmatic mindset:** I look for thoughtful solutions while avoiding unnecessary complexity and prioritizing impact.
+- **Continuous learning:** I adopt new tools, especially AI-powered ones, when they help build better and faster.
 
 ## Stack
 
 ### Frontend & UI
 
-React.js, React Native, Angular, Next.js, Vue.js, Tailwind CSS, Material UI, Styled Components, Redux, Figma, HTML y CSS.
+React.js, React Native, Angular, Next.js, Vue.js, Tailwind CSS, Material UI, Styled Components, Redux, Figma, HTML, and CSS.
 
 ### Backend & APIs
 
-Node.js, Django, Laravel, Prisma, Better Auth, GraphQL, REST APIs y flujos de autenticación.
+Node.js, Django, Laravel, Prisma, Better Auth, GraphQL, REST APIs, and authentication flows.
 
-### Bases de Datos
+### Databases
 
-PostgreSQL, MongoDB, Supabase, SQL y SQLite.
+PostgreSQL, MongoDB, Supabase, SQL, and SQLite.
 
 ### DevOps & Cloud
 
-Git, Docker, AWS, GitHub Actions y pipelines CI/CD.
+Git, Docker, AWS, GitHub Actions, and CI/CD pipelines.
 
-### IA & Developer Tooling
+### AI & Developer Tooling
 
-Uso herramientas de IA como parte activa de mi flujo de desarrollo para mejorar velocidad, calidad y claridad técnica:
+I use AI tools as an active part of my development workflow to improve speed, quality, and technical clarity:
 
 - OpenCode
 - Codex
 - GitHub Copilot Pro
 - Gemini CLI
-- Modelos de IA para código
-- Agentes de IA
-- Servidores MCP
-- Flujos basados en skills
+- AI models for code
+- AI agents
+- MCP servers
+- Skill-based workflows
 - Perplexity Pro
 
-Me interesa especialmente construir flujos donde la IA funcione como copiloto técnico: generación asistida de código, exploración de soluciones, revisión, debugging, documentación, automatización y soporte para decisiones de arquitectura.
+I am especially interested in building workflows where AI acts as a technical copilot: assisted code generation, solution exploration, code review, debugging, documentation, automation, and architectural decision support.
 
 ## Links
 
 - LinkedIn: [linkedin.com/in/victorpt25](https://linkedin.com/in/victorpt25)
-- Portafolio: [arturopt25.github.io](https://arturopt25.github.io/)
+- Portfolio: [arturopt25.github.io](https://arturopt25.github.io/)
